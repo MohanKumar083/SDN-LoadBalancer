@@ -1,48 +1,70 @@
-# SDN_Architecture
+# Getting Started with Create React App
 
-## Overview
-A modular, production-ready Software Defined Networking (SDN) simulation platform with ML-based load balancing and threat detection.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features
-- Modular SDN controllers (core, aggregation, edge) with Flask APIs
-- ML modules for load balancing and threat detection
-- Secure REST API with authentication and input validation
-- Dockerized for production deployment
-- Health checks and structured logging
-- Environment-based configuration
-- Unit and integration tests
-- API documentation (Swagger/OpenAPI)
-- CI/CD ready (GitHub Actions)
+## Available Scripts
 
-## Quick Start
+In the project directory, you can run:
 
-1. **Clone the repo:**
-	```
-	git clone <repo-url>
-	cd SDN_Architecture
-	```
-2. **Set up environment:**
-	- Copy `.env.example` to `.env` and edit as needed.
-	- Install dependencies:
-	  ```
-	  pip install -r requirements.txt
-	  ```
-3. **Run with Docker Compose:**
-	```
-	docker-compose -f simulation/docker-compose.yml up --build
-	```
-4. **Run tests:**
-	```
-	pytest tests/
-	```
+### `npm start`
 
-## Production Notes
-- Do not commit your virtual environment or secrets.
-- Use a real secret key and secure credentials in production.
-- See `.env.example` for environment variables.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## API Documentation
-- Swagger/OpenAPI docs available at `/docs` endpoint when running.
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-## License
-MIT
+### `npm test`
+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm run build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `npm run eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
